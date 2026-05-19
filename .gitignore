@@ -1,0 +1,86 @@
+# Артефакты сборки (CMake/Ninja/Qt Creator)
+/build*/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+*.ninja
+.ninja_*
+install_manifest.txt
+compile_commands.json
+
+# Qt (генерируемые файлы)
+object_script.*.Release
+object_script.*.Debug
+*_plugin_import.cpp
+/.qmake.cache
+/.qmake.stash
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+*_qmlcache.qrc
+Makefile*
+*.qm
+*.prl
+
+# Qt Creator (локальные файлы IDE)
+*.autosave
+*.pro.user*
+*.qbs.user*
+*.qmlproject.user*
+CMakeLists.txt.user*
+*creator.user*
+.qtc_clangd/
+
+# Visual Studio (если собираешь там)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Бинарники/объектники/библиотеки
+*.slo
+*.lo
+*.o
+*.obj
+*.a
+*.la
+*.lai
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Временные файлы проекта
+tools/_tmp_*
+temp*.cpp
+temp_*
+gpp_err.*
+*.out
+
+# Временные файлы Word/Docx
+*.tmp.docx
+docs/*_new.docx
+docs/~$*.docx
